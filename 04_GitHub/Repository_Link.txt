@@ -1,0 +1,9 @@
+GitHub Repository Linki:
+https://github.com/veyselduman/25905009_VeyselKaanDuman_HotelManagementSystem
+
+Öğrenci Bilgileri:
+Ad Soyad : Veysel Kaan Düman
+Okul No  : 25905009
+Ders     : BGY203 / YBS223 - Nesne Tabanlı Programlama
+Proje    : Dream Kingdom Resort Boutique Hotel (Otel Rezervasyon ve Yönetim Sistemi)
+Not      : Repository PRIVATE (Gizli) olarak ayarlanmalı ve "tohid.yousefi" Collaborator olarak eklenmelidir.
