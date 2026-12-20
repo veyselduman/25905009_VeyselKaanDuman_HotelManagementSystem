@@ -138,30 +138,28 @@ flowchart TD
 ## 8. Uygulama Ekran Görüntüleri
 
 ### 1. Ana Sayfa (Dashboard) ve 4 Katmanlı Muğla Tepe Yerleşimi
-
+![1 - Dashboard](screenshots/01_dashboard.png)
 
 ### 2. Oda Türü Yönetimi (4 Tepe Katmanı ve İmkan Bayrakları)
-
+![2 - Oda Türü Yönetimi](screenshots/02_room_types.png)
 
 ### 3. Oda Yönetimi (Oda Türü Filtreleme, Sıralama ve Kat 1–4 Sınırı)
-
+![3 - Oda Yönetimi](screenshots/03_rooms.png)
 
 ### 4. Müşteri Yönetimi (Sade Hızlı Kayıt & Standart/VIP Segmenti)
-
+![4 - Müşteri Yönetimi](screenshots/04_customers.png)
 
 ### 5. Rezervasyon Yönetimi (1 Haftalık %10 / 1 Aylık %25 Polimorfik Fiyatlandırma)
-
+![5 - Rezervasyon Yönetimi](screenshots/05_reservations.png)
 
 ### 6. Check-in / Check-out ve Ek Hizmet Yönetimi
-
+![6 - Check-In / Check-Out](screenshots/06_checkinout.png)
 
 ### 7. Ödeme / Ücret Takibi (Kredi Kartı, Nakit, Havale/EFT ve Tahsilat Geçmişi)
-
+![7 - Ödeme Yönetimi](screenshots/07_payments.png)
 
 ### 8. Raporlama (3 Dinamik LINQ Raporu ve HTML Dışa Aktarma)
-
-
-## 9. Uygulama Kullanım Akışı (Adım Adım)
+![8 - Raporlar](screenshots/08_reports.png)
 
 **Genel akış:** Ana Sayfa ➜ Oda Türü Yönetimi ➜ Oda Yönetimi ➜ Müşteri Yönetimi ➜ Rezervasyon ➜ Check-in / Check-out ➜ Ödeme / Ücret Takibi ➜ Raporlama
 
